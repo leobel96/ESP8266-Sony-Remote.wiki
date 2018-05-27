@@ -1,0 +1,12 @@
+To create our remote controller we will need some parts. To make sure that all parts fit perfectly in the 3D printed enclosure, I suggest you to buy them from the links:
+- 1 Wemos D1 mini R2 [Aliexpress](https://it.aliexpress.com/store/product/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/1331105_32529101036.html)
+- 1 Wemos D1 mini battery shield [Aliexpress](https://it.aliexpress.com/item/Battery-Shield-For-WeMos-D1-mini-single-lithium-battery-charging-boost/32679485736.html)
+- 1 little switch [Aliexpress](https://it.aliexpress.com/item/OOTDTY-20-Pcs-DC-50V-0-5A-3-Solder-Lug-Pin-2-Position-SPDT-1P2T-Mini/32830245205.html)
+- 2 little push buttons [Aliexpress](https://it.aliexpress.com/item/20PCS-Tactile-Push-Button-Switch-Momentary-12-12-7-3MM-Micro-switch-button-20PCS-10pcs/32321453548.html)
+- 1 3.7v 500mA lipo battery [Aliexpress](https://it.aliexpress.com/item/3-7V-500mAh-25C-Lipo-Battery-Spare-Parts-for-Syma-X5-X5C-H5C-X5SC-X5A-RC/32611456887.html)
+- 1 female micro usb PCB [Aliexpress](https://it.aliexpress.com/item/10pcs-Mini-Micro-USB-to-DIP-2-54mm-Adapter-Connector-Module-Board-Panel-Female-5-Pin/32715348458.html)
+- 1 male micro usb (I took it from a broken micro usb cable)
+- Thin wires (I have used a 0,14mm^2 section cable)
+- Soldering iron (with solder obviously)
+- Hot glue gun (with glue sticks obviously)
+- 500g of patience and dexterity ;)
