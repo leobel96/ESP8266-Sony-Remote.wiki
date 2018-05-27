@@ -1,4 +1,4 @@
 # Disclaimer and important Notes:
-I feel not responsible for all damage caused to objects, persons or animals. Make it at your own risk.
+**I feel not responsible for all damage caused to objects, persons or animals. Make it at your own risk.**
 As I've written in the README, this remote is compatible with many sony cameras. To know if it's compatible with your camera, you have to donwload the [Sony Camera Remote API beta SDK](https://developer.sony.com/file/download/sony-camera-remote-api-beta-sdk/), open the API Reference .pdf file and go to the "Supported API groups for each compatible cameras". Here you will find a table with the supported commands for every camera. In particular look for "Shoot Mode" "Still capture" and "Movie Recording" to take photos and record videos using the remote and for "Beep mode" to use the functionality that switches sounds on when remote battery is low (otherwise you can disable it commenting the "#define BEEP" line and using LED instead).
 
